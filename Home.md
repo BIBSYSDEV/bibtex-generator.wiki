@@ -21,9 +21,9 @@ console.log(database.toString());
 ```^^TeX
 @article{key0,
   author = {My Author},
+  journal = {Journal of Studies},
   title = {My title},
-  year = {2025},
-  journal = {Journal of Studies}
+  year = {2025}
 }
 
 ```
@@ -39,9 +39,9 @@ It is a plain-text file (extension `.bib`) that contains entries like:
 ```^^TeX
 @article{smith,
   author = {Smith, Kim},
+  journal = {Journal of Studies},
   title = {The solitude of F-Sharp},
-  year = {2025},
-  journal = {Journal of Studies}
+  year = {2025}
 }
 ```
 
