@@ -47,7 +47,7 @@ It is a plain-text file (extension `.bib`) that contains entries like:
 
 ### What is an entry?
 
-An entry is a bibliograph item.
+An entry is a bibliographic item.
 
 The aim of an entry is to form a basis for a valid citation independent of citation style.
 
