@@ -13,6 +13,7 @@ const article = new BibTeXEntry(BibTeXType.Article, {
     year: '2025',
     journal: 'Journal of Studies',
 });
+database.add(article);
 console.log(database.toString());
 ```
 
@@ -126,6 +127,7 @@ some types may require that a URL for an entry is expressed in e.g. `note` or `h
       doi: '10.NNNN/1234123X.10.2.smith.2025',
       pages: '11-55',
     });
+    database.add(entry);
     console.log(database.toString())
 ```
 
